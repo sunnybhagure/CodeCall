@@ -22,7 +22,7 @@ const createInterview = async (req, res) => {
             });
         }
 
-        // Find interviewer using existing 
+        // Find interviewer using e
         const interviewer = await User.findOne({ token });
 
         if (!interviewer) {
